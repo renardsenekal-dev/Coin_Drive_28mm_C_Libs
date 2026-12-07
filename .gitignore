@@ -1,0 +1,9 @@
+# Build output
+build/
+*.o
+*.a
+
+# Editor and OS noise
+.vscode/
+.DS_Store
+Thumbs.db

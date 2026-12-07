@@ -1,0 +1,56 @@
+Copyright (c) 2026 Vosteq. All rights reserved.
+
+BDC_VSD_28mm Host Library ("the Library")
+
+DRAFT - have this reviewed before relying on it commercially.
+
+The Library is proprietary. It is supplied to customers of Vosteq products
+under the terms of their purchase agreement or a separate written licence.
+This file states the permissions granted by default when no such agreement
+exists.
+
+PERMITTED WITHOUT A SEPARATE AGREEMENT
+
+  1. Use of the Library, in source or compiled form, in software that
+     controls a genuine Vosteq BDC_VSD motor drive, or in the development
+     of such software.
+
+  2. Modification of the source for that purpose.
+
+  3. Redistribution of the Library compiled into a product that contains a
+     Vosteq drive or software controlling one, provided this notice is
+     reproduced in the product documentation.
+
+NOT PERMITTED WITHOUT PRIOR WRITTEN PERMISSION
+
+  1. Redistribution of the source code, in whole or in part, outside the
+     organisation that obtained it.
+
+  2. Use of the Library to control a motor drive that is not a genuine
+     Vosteq product, or in the development of a competing product.
+
+  3. Sublicensing, sale, rental, or distribution of the Library as a
+     standalone product or as part of a software development kit offered
+     to third parties.
+
+  4. Removal or alteration of this notice or of any copyright notice in
+     the source files.
+
+NO WARRANTY
+
+THE LIBRARY IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL
+VOSTEQ BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
+ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE LIBRARY OR THE USE OR OTHER DEALINGS IN THE LIBRARY.
+
+SAFETY
+
+The Library controls machinery that can cause injury. It contains no
+current sensing and cannot protect a motor from overcurrent. The user is
+responsible for providing appropriate safety measures in their own design.
+
+CONTACT
+
+  renard@vosteq.tech
